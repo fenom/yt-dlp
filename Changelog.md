@@ -4,6 +4,11 @@
 # To create a release, dispatch the https://github.com/yt-dlp/yt-dlp/actions/workflows/release.yml workflow on master
 -->
 
+### 2026.12.06.071342
+
+#### Core changes
+- [Merge branch 'yt-dlp:master' into master](https://github.com/yt-dlp/yt-dlp/commit/55da471d17c098e94370d56509516ade222b144c) by [pukkandan](https://github.com/pukkandan)
+
 ### 2026.12.06
 
 #### Core changes
